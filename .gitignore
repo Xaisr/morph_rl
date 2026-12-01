@@ -1,0 +1,19 @@
+# Virtualenv internals (this folder IS the venv)
+Scripts/
+Lib/
+Include/
+etc/
+share/
+pyvenv.cfg
+*.egg-info/
+
+# Python junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
