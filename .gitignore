@@ -17,3 +17,9 @@ Thumbs.db
 .DS_Store
 .vscode/
 .idea/
+
+# Books / large binaries
+*.pdf
+
+# MuJoCo log noise
+MUJOCO_LOG.TXT
