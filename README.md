@@ -9,6 +9,7 @@ the code, run the cells, watch the failures (there are several, documented)
 before reaching the results. Stable-Baselines3 appears only in the final
 project, as a baseline and an accelerator — not as a substitute for the
 implementations that came before it.
+<img width="600" height="400" alt="bipedal_trained" src="https://github.com/user-attachments/assets/cac2f401-ec71-4415-ae4c-50c57687399e" />
 
 ---
 
