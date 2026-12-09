@@ -180,6 +180,9 @@ against a checkerboard floor so displacement is directly measurable.
   180° mid-project on intuition; the env rewards +x velocity regardless of
   which way the "mouth" faces. The honest conclusion: morphology changes the
   *difficulty landscape*, not the direction of travel.
+<img width="640" height="360" alt="laptop_run" src="https://github.com/user-attachments/assets/2c4adee6-6997-42db-a803-a2d58f46aa8d" />
+<img width="640" height="360" alt="lamp_run" src="https://github.com/user-attachments/assets/df0c2a4a-b3cd-4b47-872c-49268d5ffbfe" />
+<img width="640" height="360" alt="cabinet_run" src="https://github.com/user-attachments/assets/3c57d88b-e59e-4002-97e8-09b14178f47e" />
 
 ---
 
